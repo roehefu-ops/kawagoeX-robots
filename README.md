@@ -1,2 +1,6 @@
+
 # kawagoeX-robots
-後で書く
+Software
+https://github.com/roehefu-ops/Software
+Firmware
+https://github.com/roehefu-ops/Firmware
